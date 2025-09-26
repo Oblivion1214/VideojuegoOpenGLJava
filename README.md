@@ -1,4 +1,4 @@
-# VideojuegoOpenGLJava
+# Videojuego OpenGL Java
 Pequeño proyecto sobre el uso de la libreria OpenGL para java con modelos y escenarios 3D
 
 El uso de este programa requiere uso de las siguiente librerias:
